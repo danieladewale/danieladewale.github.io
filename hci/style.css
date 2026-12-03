@@ -115,3 +115,9 @@ summary { cursor: pointer; font-weight: 650; color: var(--navy); }
 }
 @media(max-width:380px) { .toc-grid { grid-template-columns: 1fr; } .metric-grid > div { padding: 10px; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+
+/* Final pitch brand system — slide 3 */
+:root { --navy:#0A2342; --red:#C8102E; --ink:#111827; --muted:#6B7280; --bg:#F4F6F8; --card:#FFFFFF; }
+body { font-family:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); }
+h1,h2 { font-family:Anton,Impact,system-ui,sans-serif; font-weight:400; letter-spacing:.015em; }
+.heroband { background:linear-gradient(125deg,#0A2342,#12375b); }
